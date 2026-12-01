@@ -6,7 +6,7 @@
 Sou desenvolvedor Front-end com experiência profissional na criação e manutenção de interfaces web responsivas. Trabalho com foco em código organizado, componentes reutilizáveis, boa experiência do usuário e colaboração com equipes de produto e design.
 
 📍 Suzano, SP  
-💼 Aberto a oportunidades como Desenvolvedor Front-end
+💼 Aberto a oportunidades como Desenvolvedor Front-end/Full-stack
 
 ## Sobre mim
 
