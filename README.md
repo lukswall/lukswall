@@ -16,6 +16,13 @@ Desenvolvedor com **~4 anos de experiência** evoluindo aplicações web B2B e B
 - **Entrega & Produto:** Integração com APIs REST e pipelines de **CI/CD** (**GitHub Actions** e **Azure DevOps**) em colaboração direta com Produto e Design.
 - **Full-stack & IA (projetos próprios):** Desenvolvimento de APIs e aplicações com **NestJS, Python e FastAPI**, explorando **LLMs e LangChain**.
 
+## Projetos em destaque
+
+- **[psique-ai](https://github.com/lukswall/psique-ai)** — Plataforma de documentação psicológica assistida por IA. Foco em interface moderna, fluxo de produtividade e integração com recursos de IA. *(TypeScript)*
+- **[Portfólio](https://portifolio-rosy-two-28.vercel.app)** — Meu site pessoal reunindo experiência profissional, stack técnica e projetos em produção. *(TypeScript • Vercel)*
+- **[loja-site](https://github.com/lukswall/loja-site)** — Aplicação web de e-commerce focada em interface responsiva, componentização e fluxo de navegação de produtos. *(TypeScript)*
+- **[Laboratório de Back-end](https://github.com/lukswall)** — Repositório de prática e debugging em **Node.js, NestJS e SQL**, focado em regras de negócio, consultas e resolução de problemas de back-end. *(TypeScript • SQL)*
+
 ---
 
 ## Stack Principal
