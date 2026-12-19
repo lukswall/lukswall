@@ -1,38 +1,44 @@
-
 # Olá, eu sou Lucas Wallace 👋
 
-### Desenvolvedor Front-end | React • Next.js • TypeScript • JavaScript
+### Desenvolvedor Front-end Pleno | React • Next.js • TypeScript
 
-Sou desenvolvedor Front-end com experiência profissional na criação e manutenção de interfaces web responsivas. Trabalho com foco em código organizado, componentes reutilizáveis, boa experiência do usuário e colaboração com equipes de produto e design.
+Desenvolvedor com **~4 anos de experiência** evoluindo aplicações web B2B e B2C em produção — de arquitetura front-end (Microfrontends, Monorepo, Design Systems) a performance, SSR e testes automatizados. Atualmente expandindo minha atuação para Full-stack e aplicações com IA Generativa.
 
-📍 Suzano, SP  
-💼 Aberto a oportunidades como Desenvolvedor Front-end/Full-stack
+📍 Suzano, SP (Remoto / Híbrido)  
+💼 Aberto a oportunidades como **Front-end Pleno** ou **Full-stack Júnior**
 
-## Sobre mim
+---
 
-- Desenvolvimento de interfaces com **React, Next.js, TypeScript e JavaScript**
-- Criação de **componentes reutilizáveis** e páginas responsivas
-- Integrações com **APIs REST** e manutenção de aplicações
-- Correção de bugs e implementação de interfaces a partir do **Figma**
-- Testes com **Jest** e **React Testing Library**
-- Experiência com **Git, Azure DevOps, Jira** e metodologias ágeis
-- Estudando Back-end para ampliar minha atuação como desenvolvedor
+## O que eu construo na prática
 
-## Tecnologias e ferramentas
+- **Arquitetura & Escala:** Aplicações com **React, Next.js e TypeScript**, utilizando **Microfrontends**, **Monorepos**, **SSR** e **SEO técnico (JSON-LD)**.
+- **UI & Qualidade:** **Design Systems com Storybook**, **Redux / Context API**, **React Hook Form + Zod**, **i18n** e testes automatizados com **Jest** e **React Testing Library**.
+- **Entrega & Produto:** Integração com APIs REST e pipelines de **CI/CD** (**GitHub Actions** e **Azure DevOps**) em colaboração direta com Produto e Design.
+- **Full-stack & IA (projetos próprios):** Desenvolvimento de APIs e aplicações com **NestJS, Python e FastAPI**, explorando **LLMs e LangChain**.
+
+---
+
+## Stack Principal
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000000)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Testing Library](https://img.shields.io/badge/Testing_Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
+
+**Em evolução (Back-end & IA):**
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+
+---
 
 ## Vamos conversar?
 
-[![Portfólio](https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portifolio-rosy-two-28.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucaswallacesilva/)
+[![Portfólio](https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portifolio-rosy-two-28.vercel.app)
